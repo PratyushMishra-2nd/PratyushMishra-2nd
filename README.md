@@ -1,16 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-network-dark.svg">
-  <img alt="Four public lines - agents, retrieval, systems, groundwork - above a closed production mainline. Named stations: Browser Agent, Marginalia, Typeahead." src="assets/hero-network-light.svg" width="880">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/track-dark.svg">
-  <img alt="Contribution track for the last 52 weeks, drawn as a route profile." src="assets/track-light.svg" width="880">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/duty-dark.svg">
-  <img alt="Service summary for the last twelve months: commits, pull requests, reviews and issues." src="assets/duty-light.svg" width="880">
+  <img alt="Four public lines - agents, retrieval, systems, groundwork - above a closed production mainline. Named stations: Browser Agent, LexGuard, Typeahead." src="assets/hero-network-light.svg" width="880">
 </picture>
 
 ---
@@ -92,5 +82,5 @@ useful to you, take it.
 
 </details>
 
-<sub>The map is generated from <code>tools/build.js</code>; the track redraws itself daily from <code>tools/track.js</code>.<br>
-One geometry definition, two inks, no third-party widgets.</sub>
+<sub>Drawn from <code>tools/build.js</code> — one geometry definition, two inks, no third-party widgets.<br>
+The contribution graph below is GitHub's own; no point drawing it twice.</sub>
