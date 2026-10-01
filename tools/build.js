@@ -48,9 +48,11 @@ const LINES = [
    to be — the stubs run off the line and terminate blind. */
 const MAINLINE = { key:'production', name:'IN PRODUCTION', y:432, x0:150, x1:836 };
 const STATIONS = [
-  { line:'agents',    x:352, label:'BROWSER AGENT', place:'above' },
-  { line:'retrieval', x:520, label:'LEXGUARD',      place:'below' },
-  { line:'systems',   x:596, label:'TYPEAHEAD',     place:'below' },
+  { line:'agents',    x:300, label:'BROWSER AGENT',  place:'above' },
+  { line:'agents',    x:500, label:'SIGNALLENS',     place:'above' },
+  { line:'retrieval', x:520, label:'LEXGUARD',       place:'below' },
+  { line:'systems',   x:330, label:'DILIGENCEREADY', place:'below' },
+  { line:'systems',   x:596, label:'TYPEAHEAD',      place:'below' },
 ];
 
 function linePath(l) {
@@ -127,10 +129,10 @@ function hero(P) {
     const x = 40 + i*206;
     s += R(x,510,20,5,{f:P[l.key],rx:2.5});
     s += T(x+28,516,l.name,{size:9.5,weight:700,ls:1.2,fill:P.ink});
-    const counts = { agents:'5 built', retrieval:'2 built', systems:'5 built', ground:'4 built' };
+    const counts = { agents:'3 public', retrieval:'3 public', systems:'2 public', ground:'2 public' };
     s += T(x+28,531,counts[l.key],{size:9.5,fill:P.faint,mono:true});
   });
-  return wrap(W,H,s,'A transit map of four public bodies of work — agents, retrieval, systems, groundwork — above a closed production mainline, Trackaroo. Named stations: Browser Agent, LexGuard, Typeahead.');
+  return wrap(W,H,s,'A transit map of four public bodies of work — agents, retrieval, systems, groundwork — above a closed production mainline, Trackaroo. Named stations: SignalLens, DiligenceReady, Browser Agent, LexGuard, Typeahead.');
 }
 
 /* ══ STATION PLATES ════════════════════════════════════════════════════ */
@@ -138,10 +140,75 @@ function hero(P) {
    Where a claim has a measurement behind it, the measurement is shown. */
 const PLATES = {
 
-'station-01-browser-agent': (P) => {
-  const W=880,H=300; let s=R(0,0,W,H,{f:P.bg});
+'station-01-signallens': (P) => {
+  const W=880,H=330; let s=R(0,0,W,H,{f:P.bg});
   s += R(0,0,10,H,{f:P.agents});
   s += T(44,54,'STATION 01 · AGENTS LINE',{size:9.5,weight:700,ls:2.4,fill:P.agents,mono:true});
+  s += T(44,90,'SignalLens',{size:26,weight:800,ls:-0.3,fill:P.ink});
+  s += T(44,120,'An always-on analyst for competitors, partners and regulators. It plans what to',{size:12.5,fill:P.soft});
+  s += T(44,140,'watch, waits for a human to approve, then re-checks, verifies with quoted sources',{size:12.5,fill:P.soft});
+  s += T(44,160,'and routes a card that says why the change matters to your company.',{size:12.5,fill:P.soft});
+  s += T(44,196,'Python · FastAPI · Postgres job queue · NVIDIA NIM · Next.js',{size:10.5,fill:P.faint,mono:true});
+
+  s += readout(P, 44, 250, '12 mo', 'HISTORY REPLAYED', P.agents);
+  s += readout(P, 190, 250, 'CODE', 'DECIDES EVIDENCE STATUS', P.ink);
+  s += readout(P, 384, 250, '359', 'BACKEND TESTS', P.ink);
+  s += T(44,306,'A page-change alert says something moved. The work is deciding whether it matters.',{size:11.5,fill:P.soft});
+
+  const px = 500, py = 70;
+  ['PLAN','APPROVE','WATCH','VERIFY'].forEach((v,i) => {
+    const x = px + i*84, hi = i===1;
+    s += R(x,py,70,34,{s:hi?P.agents:P.ink,w:hi?2:1.5,rx:3});
+    s += T(x+35,py+21,v,{size:9,weight:700,ls:1,fill:hi?P.agents:P.ink,anchor:'middle',mono:true});
+    if (i<3) s += ARR(x+70,py+17,x+84,py+17,{s:P.soft});
+  });
+  s += ARR(px+287,py+34,px+287,py+64,{s:P.soft});
+  s += R(px+232,py+64,110,34,{s:P.ink,w:1.5,rx:3});
+  s += T(px+287,py+85,'ROUTE',{size:9,weight:700,ls:1,fill:P.ink,anchor:'middle',mono:true});
+  s += T(px+12,py+78,'human gate',{size:10,fill:P.agents,mono:true});
+  s += T(px+12,py+94,'before anything runs',{size:10,fill:P.faint,mono:true});
+  s += R(px-2,py+120,346,36,{s:P.hair,w:1.3,d:'5 4',rx:3});
+  s += T(px+171,py+142,'every run traced: tool, model, latency, tokens',{size:10,fill:P.faint,anchor:'middle',mono:true});
+  return wrap(W,H,s,'SignalLens. An always-on agent that plans what to watch, waits for human approval, verifies changes with quoted sources and routes them to the team that owns them.');
+},
+
+'station-02-diligenceready': (P) => {
+  const W=880,H=330; let s=R(0,0,W,H,{f:P.bg});
+  s += R(0,0,10,H,{f:P.systems});
+  s += T(44,54,'STATION 02 · SYSTEMS LINE',{size:9.5,weight:700,ls:2.4,fill:P.systems,mono:true});
+  s += T(44,90,'DiligenceReady',{size:26,weight:800,ls:-0.3,fill:P.ink});
+  s += T(44,120,'Books, GSTR-2B and the bank never agree. This reconciles them nightly for the CA',{size:12.5,fill:P.soft});
+  s += T(44,140,'firms who carry thirty to eighty SMEs each, and puts a statutory deadline and a',{size:12.5,fill:P.soft});
+  s += T(44,160,'rupee figure on every exception, traceable to the file line that produced it.',{size:12.5,fill:P.soft});
+  s += T(44,196,'Python · FastAPI · Postgres 17 · Next.js · Step Functions · Lambda · Cedar',{size:10.5,fill:P.faint,mono:true});
+
+  s += readout(P, 44, 250, 'R1–R13', 'RULES IN THE ENGINE', P.systems);
+  s += readout(P, 196, 250, '0', 'FIGURES FROM A MODEL', P.ink);
+  s += readout(P, 352, 250, '01:00', 'NIGHTLY RUN, IST', P.ink);
+  s += T(44,306,'Deterministic code decides. The model only extracts and explains, and a guard checks it.',{size:11.5,fill:P.soft});
+
+  const px = 520, py = 62;
+  ['BOOKS','GSTR-2B','BANK'].forEach((v,i) => {
+    const y = py + i*46;
+    s += R(px,y,84,30,{s:P.ink,w:1.5,rx:3});
+    s += T(px+42,y+19,v,{size:9,weight:700,ls:1,fill:P.ink,anchor:'middle',mono:true});
+    s += ARR(px+84,y+15,px+150,py+61,{s:P.soft});
+  });
+  s += C(px+162,py+61,12,{f:P.bg,s:P.systems,w:2.4});
+  s += C(px+162,py+61,4.4,{f:P.systems});
+  s += T(px+162,py+94,'match',{size:10,fill:P.faint,anchor:'middle',mono:true});
+  s += ARR(px+174,py+61,px+226,py+61,{s:P.soft});
+  s += R(px+226,py+44,84,34,{s:P.systems,w:2,rx:3});
+  s += T(px+268,py+65,'SQL ₹',{size:9,weight:700,ls:1,fill:P.systems,anchor:'middle',mono:true});
+  s += R(px-2,py+150,314,36,{s:P.hair,w:1.3,d:'5 4',rx:3});
+  s += T(px+155,py+172,'numeric guard rejects any invented figure',{size:10,fill:P.faint,anchor:'middle',mono:true});
+  return wrap(W,H,s,'DiligenceReady. Books, GSTR-2B and bank data reconciled nightly by a deterministic rule engine; every rupee is a SQL aggregate and the model only explains.');
+},
+
+'station-03-browser-agent': (P) => {
+  const W=880,H=300; let s=R(0,0,W,H,{f:P.bg});
+  s += R(0,0,10,H,{f:P.agents});
+  s += T(44,54,'STATION 03 · AGENTS LINE',{size:9.5,weight:700,ls:2.4,fill:P.agents,mono:true});
   s += T(44,90,'Browser Agent',{size:26,weight:800,ls:-0.3,fill:P.ink});
   s += T(44,120,'It reads the screenshot, decides, and clicks. No hand-written selectors and no',{size:12.5,fill:P.soft});
   s += T(44,140,'recorded script — the page is re-read every turn, so a moved button does not break',{size:12.5,fill:P.soft});
@@ -163,10 +230,10 @@ const PLATES = {
   return wrap(W,H,s,'Browser Agent. Reads a screenshot, reasons, clicks. Look, reason, act, once per turn.');
 },
 
-'station-02-lexguard': (P) => {
+'station-04-lexguard': (P) => {
   const W=880,H=330; let s=R(0,0,W,H,{f:P.bg});
   s += R(0,0,10,H,{f:P.retrieval});
-  s += T(44,54,'STATION 02 · RETRIEVAL LINE',{size:9.5,weight:700,ls:2.4,fill:P.retrieval,mono:true});
+  s += T(44,54,'STATION 04 · RETRIEVAL LINE',{size:9.5,weight:700,ls:2.4,fill:P.retrieval,mono:true});
   s += T(44,90,'LexGuard',{size:26,weight:800,ls:-0.3,fill:P.ink});
   s += T(44,120,'A contract goes in. Clauses come out, scored for risk and explained in language a',{size:12.5,fill:P.soft});
   s += T(44,140,'person will actually read, with a cited chat over the document and a comparison',{size:12.5,fill:P.soft});
@@ -193,10 +260,10 @@ const PLATES = {
   return wrap(W,H,s,'LexGuard. Staged contract analysis — extract, score, explain, cite — streamed over server-sent events behind four security controls.');
 },
 
-'station-03-typeahead': (P) => {
+'station-05-typeahead': (P) => {
   const W=880,H=330; let s=R(0,0,W,H,{f:P.bg});
   s += R(0,0,10,H,{f:P.systems});
-  s += T(44,54,'STATION 03 · SYSTEMS LINE',{size:9.5,weight:700,ls:2.4,fill:P.systems,mono:true});
+  s += T(44,54,'STATION 05 · SYSTEMS LINE',{size:9.5,weight:700,ls:2.4,fill:P.systems,mono:true});
   s += T(44,90,'Distributed Search Suggestion System',{size:26,weight:800,ls:-0.3,fill:P.ink});
   s += T(44,120,'Type three letters, get the ten queries people actually search. Counts spread over a',{size:12.5,fill:P.soft});
   s += T(44,140,'150-node hash ring across three Redis shards, duplicate writes batched away, and a',{size:12.5,fill:P.soft});
@@ -224,7 +291,7 @@ const PLATES = {
   return wrap(W,H,s,'Distributed Search Suggestion System. A prefix query hits a 150-node hash ring across three Redis shards, 1.78 millisecond p95 in local load tests.');
 },
 
-'station-04-trackaroo': (P) => {
+'station-06-trackaroo': (P) => {
   const W=880,H=350; let s=R(0,0,W,H,{f:P.bg});
   s += R(0,0,10,H,{f:P.production});
   s += T(44,54,'MAINLINE · IN PRODUCTION',{size:9.5,weight:700,ls:2.4,fill:P.faint,mono:true});

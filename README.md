@@ -1,34 +1,48 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-network-dark.svg">
-  <img alt="Four public lines - agents, retrieval, systems, groundwork - above a closed production mainline. Named stations: Browser Agent, LexGuard, Typeahead." src="assets/hero-network-light.svg" width="880">
+  <img alt="Four public lines - agents, retrieval, systems, groundwork - above a closed production mainline. Named stations: SignalLens, DiligenceReady, Browser Agent, LexGuard, Typeahead." src="assets/hero-network-light.svg" width="880">
 </picture>
 
 ---
 
+<a href="https://github.com/PratyushMishra-2nd/SignalLens">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-01-signallens-dark.svg">
+  <img alt="Station 01, agents line — SignalLens. Plans what to watch, waits for approval, verifies, routes." src="assets/station-01-signallens-light.svg" width="880">
+</picture>
+</a>
+
+<a href="https://github.com/PratyushMishra-2nd/DiligenceReady">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-02-diligenceready-dark.svg">
+  <img alt="Station 02, systems line — DiligenceReady. Books, GST and bank reconciled nightly; every rupee a SQL aggregate." src="assets/station-02-diligenceready-light.svg" width="880">
+</picture>
+</a>
+
 <a href="https://github.com/PratyushMishra-2nd/Website-Automation-Agent">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-01-browser-agent-dark.svg">
-  <img alt="Station 01, agents line — Browser Agent. Reads the screenshot, decides, clicks." src="assets/station-01-browser-agent-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-03-browser-agent-dark.svg">
+  <img alt="Station 03, agents line — Browser Agent. Reads the screenshot, decides, clicks." src="assets/station-03-browser-agent-light.svg" width="880">
 </picture>
 </a>
 
 <a href="https://github.com/PratyushMishra-2nd/PROMPTWARS">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-02-lexguard-dark.svg">
-  <img alt="Station 02, retrieval line — LexGuard. Staged contract analysis, streamed, behind four security controls." src="assets/station-02-lexguard-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-04-lexguard-dark.svg">
+  <img alt="Station 04, retrieval line — LexGuard. Staged contract analysis, streamed, behind four security controls." src="assets/station-04-lexguard-light.svg" width="880">
 </picture>
 </a>
 
 <a href="https://github.com/PratyushMishra-2nd/Distributed-Search-Suggestion-System">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-03-typeahead-dark.svg">
-  <img alt="Station 03, systems line — Search Suggestion System. Prefix query across a hash ring." src="assets/station-03-typeahead-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-05-typeahead-dark.svg">
+  <img alt="Station 05, systems line — Search Suggestion System. Prefix query across a hash ring." src="assets/station-05-typeahead-light.svg" width="880">
 </picture>
 </a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-04-trackaroo-dark.svg">
-  <img alt="Mainline, in production — Trackaroo, an operations platform for vehicle dealerships. Shape published, contents withheld." src="assets/station-04-trackaroo-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/station-06-trackaroo-dark.svg">
+  <img alt="Mainline, in production — Trackaroo, an operations platform for vehicle dealerships. Shape published, contents withheld." src="assets/station-06-trackaroo-light.svg" width="880">
 </picture>
 
 ---
@@ -41,15 +55,10 @@
 | Line | Stop | What it is |
 |---|---|---|
 | Agents | [Website Cloner Agent](https://github.com/PratyushMishra-2nd/AI-Agent-CLI-Tool) | Scrapes a URL, writes a single self-contained page that resembles it. One JSON action per turn. |
-| Agents | [OutreachAI Suite](https://github.com/PratyushMishra-2nd/AI-Powered-Sales-Automation-Persuasion) | Five sales tools off one context — outreach, A/B angles, reply analysis, objection drills, call prep. |
-| Agents | [GENAI](https://github.com/PratyushMishra-2nd/GENAI) | Prompt craft kept in the open: every revision and the reasoning for it. |
 | Retrieval | [Marginalia](https://github.com/PratyushMishra-2nd/Google-NotebookLM-RAG) | NotebookLM rebuilt to understand it: query rewriting, LLM-as-judge reranking, answers that cite the page. |
-| Systems | [Cache + Rate limiter](https://github.com/PratyushMishra-2nd/CACHE-RATE) | Written from scratch to stop treating them as library calls. |
-| Systems | [E-commerce backend](https://github.com/PratyushMishra-2nd/E-COM_BACKEND) | Orders as a state machine, refunds as an edge that goes backwards. |
-| Systems | [Spring practice](https://github.com/PratyushMishra-2nd/SPRING_PRO) | The reps. Not interesting, load-bearing anyway. |
-| Groundwork | [LLD case studies](https://github.com/PratyushMishra-2nd/LLD_CaseStudies) | Parking lot, pen design system, snake and ladder. Modelled properly, not sketched. |
-| Groundwork | [Design patterns](https://github.com/PratyushMishra-2nd/DESIGNPATTERN) | Elevator dispatch and a ticketing system, each written to fail in an instructive way. |
-| Parked | [Virtual Try-On](https://github.com/PratyushMishra-2nd/Virtual-TryOn) | The idea worked. My interest ran out at the UI. Left standing, honestly labelled. |
+| Retrieval | [Sankalp](https://github.com/PratyushMishra-2nd/Sankalp-SIH) | SIH: field progress reports turned into schedule-ready actuals against Primavera P6. The model fills slots; a `Decimal` engine computes the percentage, and refuses to guess. |
+| Groundwork | [Congestion pricing KPI](https://github.com/PratyushMishra-2nd/FDE_ASSIGNMENT) | NYC taxi data through validation to one decision, with placebo checks. The answer is stated only as narrowly as the evidence allows. |
+| Groundwork | [HTTP/1.1 server](https://github.com/PratyushMishra-2nd/HTTP_Calculator-Server) | Raw sockets, no framework, keep-alive. Mostly about working out where one request ends and the next begins. |
 
 </details>
 
