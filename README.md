@@ -1,95 +1,34 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-network-dark.svg">
-  <img alt="Four public lines - agents, retrieval, systems, groundwork - above a closed production mainline. Named stations: SignalLens, DiligenceReady, Browser Agent, LexGuard, Typeahead." src="assets/hero-network-light.svg" width="880">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
+  <img alt="Metro map of my projects. Four lines, agents, retrieval, systems and groundwork, all pass through one hub: Trackaroo, in production and closed source." src="assets/map-light.svg" width="100%">
 </picture>
 
----
+<p><img src="assets/board-head.svg" alt="Departures: public projects" width="100%" align="top"><a href="https://github.com/PratyushMishra-2nd/Deja-Vu"><img src="assets/board-deja-vu.svg" alt="Déjà Vu: blocks the mistake your agent already made" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/AgentOrchestration"><img src="assets/board-agent-orchestration.svg" alt="Agent Orchestration: keeps each coding agent in its own files" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/CleanYourPhone"><img src="assets/board-cleanyourphone.svg" alt="CleanYourPhone: free up Android storage in plain words" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/Jaanch"><img src="assets/board-jaanch.svg" alt="Jaanch: checks investment tips against SEBI records" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/SignalLens"><img src="assets/board-signallens.svg" alt="SignalLens: watches rivals, quotes its sources" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/DiligenceReady"><img src="assets/board-diligenceready.svg" alt="DiligenceReady: books, GST and bank, reconciled nightly" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/Distributed-Search-Suggestion-System"><img src="assets/board-typeahead.svg" alt="Typeahead: search suggestions over a Redis hash ring" width="100%" align="top"></a><a href="https://github.com/PratyushMishra-2nd/PROMPTWARS"><img src="assets/board-lexguard.svg" alt="LexGuard: reads a contract, scores every clause" width="100%" align="top"></a></p>
 
-<a href="https://github.com/PratyushMishra-2nd/SignalLens">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-01-signallens-dark.svg">
-  <img alt="Station 01, agents line — SignalLens. Plans what to watch, waits for approval, verifies, routes." src="assets/station-01-signallens-light.svg" width="880">
-</picture>
-</a>
-
-<a href="https://github.com/PratyushMishra-2nd/DiligenceReady">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-02-diligenceready-dark.svg">
-  <img alt="Station 02, systems line — DiligenceReady. Books, GST and bank reconciled nightly; every rupee a SQL aggregate." src="assets/station-02-diligenceready-light.svg" width="880">
-</picture>
-</a>
-
-<a href="https://github.com/PratyushMishra-2nd/Website-Automation-Agent">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-03-browser-agent-dark.svg">
-  <img alt="Station 03, agents line — Browser Agent. Reads the screenshot, decides, clicks." src="assets/station-03-browser-agent-light.svg" width="880">
-</picture>
-</a>
-
-<a href="https://github.com/PratyushMishra-2nd/PROMPTWARS">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-04-lexguard-dark.svg">
-  <img alt="Station 04, retrieval line — LexGuard. Staged contract analysis, streamed, behind four security controls." src="assets/station-04-lexguard-light.svg" width="880">
-</picture>
-</a>
-
-<a href="https://github.com/PratyushMishra-2nd/Distributed-Search-Suggestion-System">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-05-typeahead-dark.svg">
-  <img alt="Station 05, systems line — Search Suggestion System. Prefix query across a hash ring." src="assets/station-05-typeahead-light.svg" width="880">
-</picture>
-</a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/station-06-trackaroo-dark.svg">
-  <img alt="Mainline, in production — Trackaroo, an operations platform for vehicle dealerships. Shape published, contents withheld." src="assets/station-06-trackaroo-light.svg" width="880">
-</picture>
-
----
+**Start with [Déjà Vu](https://github.com/PratyushMishra-2nd/Deja-Vu).** It gives a coding agent a memory of your corrections and blocks the ones a script can catch. Its command guard is tested on 369 cases, and the README lists what it still misses.
 
 <details>
-<summary><b>The rest of the network</b> — everything else that is public</summary>
+<summary><b>The other stops on the map</b></summary>
 
 <br>
 
 | Line | Stop | What it is |
 |---|---|---|
-| Agents | [Website Cloner Agent](https://github.com/PratyushMishra-2nd/AI-Agent-CLI-Tool) | Scrapes a URL, writes a single self-contained page that resembles it. One JSON action per turn. |
-| Retrieval | [Marginalia](https://github.com/PratyushMishra-2nd/Google-NotebookLM-RAG) | NotebookLM rebuilt to understand it: query rewriting, LLM-as-judge reranking, answers that cite the page. |
-| Retrieval | [Sankalp](https://github.com/PratyushMishra-2nd/Sankalp-SIH) | SIH: field progress reports turned into schedule-ready actuals against Primavera P6. The model fills slots; a `Decimal` engine computes the percentage, and refuses to guess. |
-| Groundwork | [Congestion pricing KPI](https://github.com/PratyushMishra-2nd/FDE_ASSIGNMENT) | NYC taxi data through validation to one decision, with placebo checks. The answer is stated only as narrowly as the evidence allows. |
-| Groundwork | [HTTP/1.1 server](https://github.com/PratyushMishra-2nd/HTTP_Calculator-Server) | Raw sockets, no framework, keep-alive. Mostly about working out where one request ends and the next begins. |
+| Retrieval | [Marginalia](https://github.com/PratyushMishra-2nd/Google-NotebookLM-RAG) | NotebookLM rebuilt to understand it: query rewriting, reranking, answers that cite the page. |
+| Retrieval | [Sankalp](https://github.com/PratyushMishra-2nd/Sankalp-SIH) | Turns field progress reports into schedule-ready actuals. The model fills slots; code computes the percentage. |
+| Groundwork | [bcurl](https://github.com/PratyushMishra-2nd/BHTTP-1-HTTP-in-Binary) | A client for a binary HTTP protocol, written from the spec alone against a server in another language. |
+| Groundwork | [HTTP/1.1 server](https://github.com/PratyushMishra-2nd/HTTP_Calculator-Server) | Raw sockets, no framework, keep-alive. |
+| Groundwork | [Congestion pricing](https://github.com/PratyushMishra-2nd/FDE_ASSIGNMENT) | NYC taxi data taken to one decision, with placebo checks. |
 
 </details>
 
 <details>
-<summary><b>What I am actually interested in</b></summary>
+<summary><b>The hub: Trackaroo</b></summary>
 
 <br>
 
-Agents that take actions, not agents that chat. Retrieval that can show its source. The unglamorous
-middle of a system — the ring, the bucket, the queue, the migration — because that is where a demo
-either becomes a product or quietly stops working.
-
-Most of what I know came from the same loop: build it small and ugly, put it in front of someone who
-depends on it, then find out which part was wrong. A report that took thirty seconds taught me more
-about N+1 queries than any article did.
+An operations platform that vehicle dealerships use every day: CRM, bookings, banking, warranty and vehicle operations. I co-founded it in December 2024 and own the backend and the schema. The code stays closed. I am also studying computer science at Scaler School of Technology.
 
 </details>
 
-<details>
-<summary><b>Currently</b></summary>
-
-<br>
-
-Co-founder and engineer at <b>Trackaroo</b> in Bangalore since December 2024, and reading computer
-science at <b>Scaler School of Technology</b>. Trackaroo is a commercial product in daily use, so its
-code, schema and customers stay closed — what I can say about it is on its plate above.
-
-Working through distributed systems, retrieval and agent tooling in the open. If something here is
-useful to you, take it.
-
-</details>
-
-<sub>Drawn from <code>tools/build.js</code> — one geometry definition, two inks, no third-party widgets.<br>
-The contribution graph below is GitHub's own; no point drawing it twice.</sub>
+<sub>The map and board are plain SVG from <a href="tools/build.js">one script</a>. A daily GitHub Action updates the stars and dates.</sub>
