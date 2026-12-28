@@ -30,5 +30,3 @@
 An operations platform that vehicle dealerships use every day: CRM, bookings, banking, warranty and vehicle operations. I co-founded it in December 2024 and own the backend and the schema. The code stays closed. I am also studying computer science at Scaler School of Technology.
 
 </details>
-
-<sub>The map and board are plain SVG from <a href="tools/build.js">one script</a>. A daily GitHub Action updates the stars and dates.</sub>
